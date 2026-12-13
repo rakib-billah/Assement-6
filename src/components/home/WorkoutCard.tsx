@@ -60,7 +60,7 @@ const icon = {
 
 const WorkoutCard = ({ workout }: { workout: IWorkout }) => {
   return (
-    <section>
+    <div>
       <div className="font-inter overflow-hidden border border-transparent hover:border-[#C2F800]/60 transition-all duration-300 rounded-2xl">
         {/* Workout Image */}
         <div className="w-full h-[200px] rounded-t-xl overflow-hidden">
@@ -127,7 +127,7 @@ const WorkoutCard = ({ workout }: { workout: IWorkout }) => {
           </div>
         </div>
       </div>
-    </section>
+    </div>
   );
 };
 export default WorkoutCard;
