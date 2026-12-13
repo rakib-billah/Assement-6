@@ -41,7 +41,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <WorkoutProvider>
           <Navmenu />
           {/* <main className="flex-1">{children}</main> */}
-          {/* <Footer /> */}
+          <Footer />
           {/* <Toaster position="top-right" reverseOrder={false} /> */}
         </WorkoutProvider>
       </body>
