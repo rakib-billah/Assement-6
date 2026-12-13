@@ -130,5 +130,4 @@ const WorkoutCard = ({ workout }: { workout: IWorkout }) => {
     </section>
   );
 };
-
 export default WorkoutCard;
