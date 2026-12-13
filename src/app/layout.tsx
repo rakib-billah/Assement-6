@@ -40,7 +40,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-screen flex flex-col">
         <WorkoutProvider>
           <Navmenu />
-          {/* <main className="flex-1">{children}</main> */}
+          <main className="flex-1">{children}</main>
           <Footer />
           <Toaster position="top-right" reverseOrder={false} />
         </WorkoutProvider>
